@@ -1,1 +1,1 @@
-alterado, roubado, salgado. abc
+alterado, roubado, salgado.
